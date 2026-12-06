@@ -15,6 +15,8 @@ Always:
 - **Scripts before reading** (`DiGi.Maintenance/Scripts`): `StatusAllRepos.ps1`, `GetApi.ps1`, `TestSummary.ps1` (builds
   the library, failures only), `BuildAll.ps1 -Summary`, `CheckGuidelineRules.ps1 -Changed`; workflow skills `digi-verify`,
   `digi-status`, `digi-api`, `digi-issue`, `digi-guideline-change`.
+- **Local model first** for one-file xUnit facts, XML docs and pattern code when LM Studio has the model loaded:
+  `LocalModelServer.ps1 draft` (build/facts/rule gate) and a `ledger` verdict (`maintenance-local-model-server` §8).
 
 ## Skills — load the one matching the task (`skills/<name>/SKILL.md`)
 A skill opens with its **Checklist**; read only the `guideline.md` section a line names (incidents: `evidence.md`).
@@ -58,6 +60,6 @@ A skill opens with its **Checklist**; read only the `guideline.md` section a lin
 
 ### Maintenance
 - **maintenance-scripts:** Use when running or writing DiGi.Maintenance scripts or scripted edits - context scripts first, conf keys, *AllRepos sweeps and the -NoCommit trap, BuildAll order, line endings.
-- **maintenance-local-model-server:** Use when delegating to a local LM Studio model or sizing a sub-agent task - client limit under server context, one slot, thinking budget, LocalModelServer.ps1 preflight.
+- **maintenance-local-model-server:** Use when delegating to a local LM Studio model, drafting one file behind a build gate or sizing a sub-agent task - draft and ledger, client limit under server context, one slot, thinking budget.
 - **maintenance-ai-guidelines-propagation:** Use when adding, splitting, renaming or removing an AI Guideline or regenerating .agents/skills - Guidelines.json, checklist-first layout, Evidence files, UpdateAgents.ps1.
 <!-- guidelines:end -->
